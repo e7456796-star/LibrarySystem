@@ -1,0 +1,34 @@
+{
+  "Users": [
+    {
+      "Id": 1,
+      "Login": "admin",
+      "PasswordHash": "7Bw3mQj3XkR3YmR3YjR3YmR3YjR3YmR3YjR3YmR3YjQ=",
+      "Role": 0,
+      "ReaderId": null,
+      "IsActive": true,
+      "CreatedAt": "2024-01-01T00:00:00",
+      "LastLogin": null
+    },
+    {
+      "Id": 2,
+      "Login": "librarian",
+      "PasswordHash": "...",
+      "Role": 1,
+      "ReaderId": null,
+      "IsActive": true,
+      "CreatedAt": "2024-01-01T00:00:00",
+      "LastLogin": null
+    },
+    {
+      "Id": 3,
+      "Login": "reader",
+      "PasswordHash": "...",
+      "Role": 2,
+      "ReaderId": null,
+      "IsActive": true,
+      "CreatedAt": "2024-01-01T00:00:00",
+      "LastLogin": null
+    }
+  ]
+}
